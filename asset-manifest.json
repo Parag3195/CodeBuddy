@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/CodeBuddy/static/css/main.e6c13ad2.css",
-    "main.js": "/CodeBuddy/static/js/main.b0a7426d.js",
+    "main.js": "/CodeBuddy/static/js/main.9fb70a68.js",
     "static/js/453.c5a21996.chunk.js": "/CodeBuddy/static/js/453.c5a21996.chunk.js",
     "index.html": "/CodeBuddy/index.html",
     "main.e6c13ad2.css.map": "/CodeBuddy/static/css/main.e6c13ad2.css.map",
-    "main.b0a7426d.js.map": "/CodeBuddy/static/js/main.b0a7426d.js.map",
+    "main.9fb70a68.js.map": "/CodeBuddy/static/js/main.9fb70a68.js.map",
     "453.c5a21996.chunk.js.map": "/CodeBuddy/static/js/453.c5a21996.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.b0a7426d.js"
+    "static/js/main.9fb70a68.js"
   ]
 }
